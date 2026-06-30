@@ -18,6 +18,18 @@ export default function Sidebar() {
           Inventory
         </Link>
 
+        <Link href="/purchase-orders" className="block hover:text-blue-300">
+          Purchase Orders
+        </Link>
+
+        <Link href="/reports" className="block hover:text-blue-300">
+          Reports
+        </Link>
+
+        <Link href="/forecasting" className="block hover:text-blue-300">
+          Forecasting
+        </Link>
+
         <Link href="/login" className="block hover:text-blue-300">
           Login
         </Link>
